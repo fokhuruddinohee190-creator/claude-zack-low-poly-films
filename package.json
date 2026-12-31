@@ -1,5 +1,5 @@
 {
   "private": true,
   "type": "module",
-  "dependencies": { "@andresaya/edge-tts": "^1.9.0" }
+  "dependencies": { "@andresaya/edge-tts": "latest" }
 }
