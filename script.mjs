@@ -14,9 +14,9 @@ async function main() {
   const tts = new EdgeTTS();
   await tts.synthesize(text, VOICE);
 
-  if (typeof tts.toSRT !== 'function' || typeof tts.getSentenceBoundaries !== 'function') {
+  //if (typeof tts.toSRT !== 'function' || typeof tts.getSentenceBoundaries !== 'function') {
     throw new Error('edge-tts-এর এই ভার্সনে SRT সাপোর্ট নেই, নতুন ভার্সন ইনস্টল করুন');
-  }
+  }//
 
   const audio = await tts.toFile(`${OUT}/narration`);
   const sentences = tts.getSentenceBoundaries();
