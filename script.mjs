@@ -1,5 +1,5 @@
 // ন্যারেশন টেক্সট থেকে ভয়েস (MP3), বাউন্ডারি ও সাবটাইটেল (SRT) তৈরি করে
-import { EdgeTTS } from '@andresaya/edge-tts';
+import EdgeTTS from '@andresaya/edge-tts'; '@andresaya/edge-tts';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 
 const INPUT = process.env.INPUT || 'narration.txt';
