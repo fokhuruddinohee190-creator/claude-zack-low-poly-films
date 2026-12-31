@@ -5,13 +5,13 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 const INPUT = process.env.INPUT || 'narration.txt';
 const VOICE = process.env.VOICE || 'en-US-AndrewNeural'; // বাংলার জন্য: bn-BD-PradeepNeural
 const OUT = 'out';
+  const tts = new EdgeTTS();
 
 async function main() {
   const text = (await readFile(INPUT, 'utf8')).trim();
   if (!text) throw new Error(`${INPUT} ফাইলটি খালি`);
   await mkdir(OUT, { recursive: true });
 
-  const tts = new EdgeTTS();
   await tts.synthesize(text, VOICE);
 
   //if (typeof tts.toSRT !== 'function' || typeof tts.getSentenceBoundaries !== 'function') {
