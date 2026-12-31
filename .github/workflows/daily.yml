@@ -25,7 +25,7 @@ jobs:
         run: if [ -f package-lock.json ]; then npm ci; elif [ -f package.json ]; then npm install; fi
 
       - name: Run script
-        run: node "$SCRIPT"
+        run: node "./$SCRIPT"
 
       - name: Save output
         uses: actions/upload-artifact@v4
